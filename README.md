@@ -23,7 +23,7 @@
 
 <!--STRAND:START-->
 > 🧬 **Strand do dia** (muda todo dia, sorteado pelo Chiral Sync):
-> *“Se o build caiu, levante. Equilíbrio é prática.”*
+> *“Cada repositório é uma cidade reconectada à rede.”*
 <!--STRAND:END-->
 
 <img src="assets/strand-divider.svg" width="100%" alt=""/>
@@ -128,7 +128,7 @@ timeline
 
 <!--DELIVERIES:START-->
 ```diff
-# LOG DA REDE QUIRAL · sincronizado em 24/12/2026 12:58 BRT
+# LOG DA REDE QUIRAL · sincronizado em 25/12/2026 13:02 BRT
   [15/11/2026 13:41] Projeto-Brasa-Hackaton-NASA ..... ENTREGUE ✔
   [17/08/2026 22:09] jujutsu-battle .................. ENTREGUE ✔
   [17/08/2026 21:28] Warm-memories-template .......... ENTREGUE ✔
