@@ -23,7 +23,7 @@
 
 <!--STRAND:START-->
 > 🧬 **Strand do dia** (muda todo dia, sorteado pelo Chiral Sync):
-> *“A chuva apaga o caminho, mas o git lembra de tudo.”*
+> *“Nenhum deploy é pesado demais quando a rota está bem planejada.”*
 <!--STRAND:END-->
 
 <img src="assets/strand-divider.svg" width="100%" alt=""/>
@@ -128,7 +128,7 @@ timeline
 
 <!--DELIVERIES:START-->
 ```diff
-# LOG DA REDE QUIRAL · sincronizado em 31/12/2026 13:50 BRT
+# LOG DA REDE QUIRAL · sincronizado em 01/01/2027 13:57 BRT
   [15/11/2026 13:41] Projeto-Brasa-Hackaton-NASA ..... ENTREGUE ✔
   [17/08/2026 22:09] jujutsu-battle .................. ENTREGUE ✔
   [17/08/2026 21:28] Warm-memories-template .......... ENTREGUE ✔
